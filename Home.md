@@ -1,0 +1,11 @@
+Welcome to the fpga_helpers wiki!
+
+## Vendor's tool installation guides
+* **ISE:** [ISE Design Suite 14: Release Notes, Installation, and Licensing (UG631)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx14_7/irn.pdf)
+* **Vivado:** [Vivado Design Suite User Guide - Release Notes, Installation, and Licensing (UG973)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_4/ug973-vivado-release-notes-install-license.pdf)
+* **Quartus:** [Intel FPGA Software Installation and Licensing](https://www.altera.com/en_US/pdfs/literature/manual/quartus_install.pdf)
+* **Libero-SoC:** [Libero SoC Software - Installation and Licensing Guide](https://www.microsemi.com/document-portal/doc_view/131602-libero-software-installation-and-licensing-guide)
+* **iCEcube2:** [iCEcube2 Installation Guide](http://www.latticesemi.com/view_document?document_id=52038)
+
+## Free Software flow
+* [Yosys+Arachne+IceStorm](http://www.clifford.at/icestorm/)
