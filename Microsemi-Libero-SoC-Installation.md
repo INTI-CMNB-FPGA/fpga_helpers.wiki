@@ -48,9 +48,8 @@ aptitude safe-upgrade
 ```
 * Install packages:
 ```
-aptitude install libxm4 libglib2.0-0:i386 libfreetype6:i386 libsm6:i386 libxrender1:i386 libfontconfig1:i386
+aptitude install libxm4 libglib2.0-0:i386 libfreetype6:i386 libsm6:i386 libxrender1:i386 libfontconfig1:i386 libxext6:i386
 ```
-
 
 ### Run
 * Export some environment variables:
