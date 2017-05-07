@@ -2,11 +2,13 @@
 
 ## GNU/Linux
 
+We use */opt/Microsemi* as root installation path.
+
 ### Libero SoC suite
 * Download Libero SoC for Linux from Microsemi web (with a name similar to *LiberoSoC_Lin_vXX.Y.tar.gz*).
 * Decompress it.
 * Run with sudo or as root: `./LiberoSoC_vXX.YLinux.bin`
-* Follow the instruction of the installer.
+* Follow the instructions of the installer.
 
 ### FlashPro5 support
 * Create */etc/udev/rules.d/70-microsemi.rules* with the following content:
@@ -15,3 +17,22 @@ BUS=="usb",SYSFS{idProduct}=="2008",SYSFS{idVendor}=="1514",MODE="0660",GROUP="p
 BUS=="usb",SYSFS{idProduct}=="6001",SYSFS{idVendor}=="0403",MODE="0660",GROUP="plugdev",SYMLINK+="FTDI232"
 ```
 * **NOTE:** You can change *plugdev* group.
+
+### License Setup
+* Request a License in Microsemi web (you need to provide your MAC address).It is emailed to the address you provided. A *License.dat* file is attached to the email.
+* Donwload [Linux License Server Daemons](https://www.microsemi.com/products/fpga-soc/design-resources/licensing#downloads) and decompress it. Put the resulting folder in where yo want (ex */opt/Microsemi/Linux_Licensing_Daemon*) and move *License.dat* inside it.
+* Edit *License.dat*. Change:
+```
+SERVER <put.hostname.here> XXXXXXXXXXXX 1702
+DAEMON actlmgrd path_to_actlmgrd/actlmgrd
+DAEMON mgcld  path_to_mgcld/mgcld
+VENDOR snpslmd  path_to_snpslmd/snpslmd
+```
+To, depending where you put the daemons, something like:
+```
+SERVER <localhost> 0025b356bda6 1702
+DAEMON actlmgrd /opt/Microsemi/Linux_Licensing_Daemon/actlmgrd
+DAEMON mgcld  /opt/Microsemi/Linux_Licensing_Daemon/mgcld
+VENDOR snpslmd  /opt/Microsemi/Linux_Licensing_Daemon/snpslmd
+```
+* LSB Core must be installed to run daemons: `aptitude install lsb-core`
