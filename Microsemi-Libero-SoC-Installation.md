@@ -22,6 +22,7 @@ BUS=="usb",SYSFS{idProduct}=="6001",SYSFS{idVendor}=="0403",MODE="0660",GROUP="p
 ### License Setup
 * Request a License in Microsemi web (you need to provide your MAC address).It is emailed to the address you provided. A *License.dat* file is attached to the email.
 * Donwload [Linux License Server Daemons](https://www.microsemi.com/products/fpga-soc/design-resources/licensing#downloads) and decompress it. Put the resulting folder in where yo want (ex */opt/Microsemi/Linux_Licensing_Daemon*) and move *License.dat* inside it.
+* Change permissions:`chmod 755 Linux_Licensing_Daemon/*`
 * Edit *License.dat*. Change:
 ```
 SERVER <put.hostname.here> XXXXXXXXXXXX 1702
@@ -39,8 +40,15 @@ VENDOR snpslmd  /opt/Microsemi/Linux_Licensing_Daemon/snpslmd
 * LSB Core must be installed to run daemons: `aptitude install lsb-core`
 
 ### Extra packages
+* Add support to i386 architecture:
 ```
-aptitude install libxm4
+dpkg --add-architecture i386
+aptitude update
+aptitude safe-upgrade
+```
+* Install packages:
+```
+aptitude install libxm4 libglib2.0-0:i386 libfreetype6:i386 libsm6:i386 libxrender1:i386 libfontconfig1:i386
 ```
 
 
