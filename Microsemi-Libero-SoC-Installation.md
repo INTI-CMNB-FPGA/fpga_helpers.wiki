@@ -2,7 +2,7 @@
 
 ## GNU/Linux
 
-* Example of Libero SoC v11.8 over Debian 8.
+* Example of Libero SoC v11.8 over Debian 8 (64 bits)
 * We use */opt/Microsemi* as root installation path.
 
 ### Libero SoC suite
@@ -38,12 +38,18 @@ VENDOR snpslmd  /opt/Microsemi/Linux_Licensing_Daemon/snpslmd
 ```
 * LSB Core must be installed to run daemons: `aptitude install lsb-core`
 
+### Extra packages
+```
+aptitude install libxm4
+```
+
+
 ### Run
 * Export some environment variables:
 ```
 export LM_LICENSE_FILE=1702@localhost:$LM_LICENSE_FILE
 export SNPSLMD_LICENSE_FILE=1702@localhost:$SNPSLMD_LICENSE_FILE
-export LD_LIBRARY_PATH=/opt/Microsemi/Libero_v11.8/Libero/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:/opt/Microsemi/Libero_v11.8/Libero/lib:$LD_LIBRARY_PATH
 export DISPLAY=:0
 export PATH=/opt/Microsemi/Libero_v11.8/Libero/bin:${PATH}
 ```
