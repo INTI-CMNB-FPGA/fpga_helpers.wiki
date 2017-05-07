@@ -2,7 +2,7 @@
 
 ## GNU/Linux
 
-* Example of Libero SoC v11.8 over Debian 8 (64 bits)
+* Example of Libero SoC v11.8 with Debian 8 (64 bits)
 * We use */opt/Microsemi* as root installation path.
 
 ### Libero SoC suite
@@ -32,7 +32,7 @@ VENDOR snpslmd  path_to_snpslmd/snpslmd
 ```
 To, depending where you put the daemons, something like:
 ```
-SERVER <localhost> 0025b356bda6 1702
+SERVER localhost 0025b356bda6 1702
 DAEMON actlmgrd /opt/Microsemi/Linux_Licensing_Daemon/actlmgrd
 DAEMON mgcld  /opt/Microsemi/Linux_Licensing_Daemon/mgcld
 VENDOR snpslmd  /opt/Microsemi/Linux_Licensing_Daemon/snpslmd
@@ -55,9 +55,7 @@ aptitude install libxm4 libglib2.0-0:i386 libfreetype6:i386 libsm6:i386 libxrend
 * Export some environment variables:
 ```
 export LM_LICENSE_FILE=1702@localhost:$LM_LICENSE_FILE
-export SNPSLMD_LICENSE_FILE=1702@localhost:$SNPSLMD_LICENSE_FILE
 export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:/opt/Microsemi/Libero_v11.8/Libero/lib:$LD_LIBRARY_PATH
-export DISPLAY=:0
 export PATH=/opt/Microsemi/Libero_v11.8/Libero/bin:${PATH}
 ```
 * Run the license daemons:
