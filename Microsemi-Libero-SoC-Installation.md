@@ -2,7 +2,8 @@
 
 ## GNU/Linux
 
-We use */opt/Microsemi* as root installation path.
+* Example of Libero SoC v11.8 over Debian 8.
+* We use */opt/Microsemi* as root installation path.
 
 ### Libero SoC suite
 * Download Libero SoC for Linux from Microsemi web (with a name similar to *LiberoSoC_Lin_vXX.Y.tar.gz*).
@@ -36,3 +37,17 @@ DAEMON mgcld  /opt/Microsemi/Linux_Licensing_Daemon/mgcld
 VENDOR snpslmd  /opt/Microsemi/Linux_Licensing_Daemon/snpslmd
 ```
 * LSB Core must be installed to run daemons: `aptitude install lsb-core`
+
+### Run
+* Export some environment variables:
+```
+export LM_LICENSE_FILE=1702@localhost:$LM_LICENSE_FILE
+export SNPSLMD_LICENSE_FILE=1702@localhost:$SNPSLMD_LICENSE_FILE
+export LD_LIBRARY_PATH=/opt/Microsemi/Libero_v11.8/Libero/lib:$LD_LIBRARY_PATH
+export DISPLAY=:0
+export PATH=/opt/Microsemi/Libero_v11.8/Libero/bin:${PATH}
+```
+* Run the license daemons:
+```
+/opt/Microsemi/Linux_Licensing_Daemon/lmgrd -c /opt/Microsemi/Linux_Licensing_Daemon/License.dat -log /tmp/lmgrd.log
+```
