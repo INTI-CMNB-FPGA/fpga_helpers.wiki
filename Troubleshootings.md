@@ -9,4 +9,9 @@ Do:
 ```
 $ ldd "BINARY_PATH"
 ```
-* Several times, they says be 64 bits only, but need 32 bits libraries.
+To see if something is missing.
+* Several times, they says be 64 bits only, but need 32 bits libraries. If you see something like:
+```
+error while loading shared libraries: libXft.so.2: wrong ELF class: ELFCLASS64
+```
+Try installing 32 bits versions of the library (arch i386).
