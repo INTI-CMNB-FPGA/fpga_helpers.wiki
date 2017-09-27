@@ -1,4 +1,4 @@
-# Microsemi Libero SoC Installation
+# Libero SoC Installation
 
 ## GNU/Linux
 
