@@ -1,13 +1,11 @@
-# ISE Installation
-
-## GNU/Linux
+# GNU/Linux
 
 * Example of ISE 14.7 with Debian 8 (64 bits)
 * We use */opt/Xilinx* as root installation path.
 
-### ISE suite
+## ISE suite
 
-### Xilinx's programmer support
+## Xilinx's programmer support
 * Copy *.hex from *<ISE_ROOT>/ISE/bin/lin64/* to */usr/share/*.
 * Create */etc/udev/rules.d/xusbdfwu.rules* with:
 ```
@@ -26,10 +24,10 @@ ATTRS{idVendor}=="09fb", ATTRS{idProduct}=="6001", MODE="664", GROUP="plugdev"
 * Install the package fxload: `aptitude install fxload`
 * **NOTE:** you must be a member of the group *plugdev*.
 
-### Digilent's programmer support
+## Digilent's programmer support
 
-### License Setup
+## License Setup
 
-### Extra packages
+## Extra packages
 
-### Run
+## Run
