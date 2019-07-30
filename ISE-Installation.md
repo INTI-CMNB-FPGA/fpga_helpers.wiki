@@ -1,13 +1,13 @@
 # GNU/Linux
 
-* Example of ISE 14.7 with Debian 8 (64 bits)
-* We use */opt/Xilinx* as root installation path.
+* Example of ISE 14.7 with Debian 9 (64 bits)
+* We use `/opt/Xilinx` as root installation path.
 
 ## ISE suite
 
 ## Xilinx's programmer support
-* Copy *.hex from *<ISE_ROOT>/ISE/bin/lin64/* to */usr/share/*.
-* Create */etc/udev/rules.d/xusbdfwu.rules* with:
+* Copy `<ISE_ROOT>/ISE/bin/lin64/*.hex` to `/usr/share/`.
+* Create `/etc/udev/rules.d/xusbdfwu.rules` with:
 ```
 # version 0003
 ATTRS{idVendor}=="03fd", ATTRS{idProduct}=="0008", MODE="666"
@@ -26,8 +26,15 @@ ATTRS{idVendor}=="09fb", ATTRS{idProduct}=="6001", MODE="664", GROUP="plugdev"
 
 ## Digilent's programmer support
 
+* Install [adept2](https://reference.digilentinc.com/reference/software/adept/start?redirect=1#software_downloads) for Linux (runtime)
+* Go to `<ISE_ROOT>/ISE/bin/lin64/digilent/libCseDigilent_2.4.4-x86_64`.
+* Run `./install.sh "instpath=<ISE_ROOT>/ISE"`.
+
 ## License Setup
 
 ## Extra packages
 
 ## Run
+
+* `<ISE_ROOT>/settings64.sh`
+* `ise`
