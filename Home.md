@@ -4,9 +4,9 @@ Welcome to the fpga_helpers wiki!
 * **ISE:**
   * [ISE Design Suite 14: Release Notes, Installation, and Licensing (UG631)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx14_7/irn.pdf)
 * **Vivado:**
-  * [Vivado Design Suite User Guide - Release Notes, Installation, and Licensing (UG973)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_4/ug973-vivado-release-notes-install-license.pdf)
+  * [Vivado Design Suite User Guide - Release Notes, Installation, and Licensing (UG973)](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_1/ug973-vivado-release-notes-install-license.pdf)
 * **Quartus:**
-  * [Intel FPGA Software Installation and Licensing](https://www.altera.com/en_US/pdfs/literature/manual/quartus_install.pdf)
+  * [Intel FPGA Software Installation and Licensing](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/manual/quartus_install.pdf)
 * **Libero-SoC:**
   * [Libero SoC Software - Installation and Licensing Guide](https://www.microsemi.com/document-portal/doc_view/131602-libero-software-installation-and-licensing-guide)
   * [Libero SoC Linux Environment Setup User Guide - UG0710 User Guide](http://www.microsemi.com/document-portal/doc_download/132361-how-to-set-up-your-linux-environment-for-libero)
