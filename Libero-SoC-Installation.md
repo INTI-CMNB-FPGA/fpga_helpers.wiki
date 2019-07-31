@@ -1,7 +1,7 @@
 # GNU/Linux
 
-* Example of Libero SoC v11.8 with Debian 8 (64 bits)
-* We use */opt/Microsemi* as root installation path.
+* Example of Libero SoC v12.1 with Debian 9 (64 bits)
+* We use `/opt/Microsemi` as root installation path.
 
 ## Libero SoC suite
 * Download Libero SoC for Linux from Microsemi web (with a name similar to *LiberoSoC_Lin_vXX.Y.tar.gz*).
@@ -44,9 +44,17 @@ dpkg --add-architecture i386
 aptitude update
 aptitude safe-upgrade
 ```
-* Install packages:
+* Install 32 bits packages:
 ```
-aptitude install libxm4 libglib2.0-0:i386 libfreetype6:i386 libsm6:i386 libxrender1:i386 libfontconfig1:i386 libxext6:i386 libxft2:i386 libncurses5:i386
+libasound2:i386 libbsd0:i386 libc6:i386 libdbus-1-3:i386 libegl1-glvnd-nvidia:i386 libexpat1:i386 libffi6:i386 libfontconfig1:i386 libfreetype6:i386 libgcc1:i386 libgcrypt20:i386 libglib2.0-0:i386 libgl1-glvnd-nvidia-glx:i386 libgpg-error0:i386 libice6:i386 libjpeg62-turbo:i386 liblz4-1:i386 liblzma5:i386 libnspr4:i386 libnss3:i386 libpcre3:i386 libpng16-16:i386 libpulse0:i386 libsm6:i386 libsqlite3-0:i386 libstdc++6:i386 libsystemd0:i386 libuuid1:i386 libx11-6:i386 libx11-xcb1:i386 libxau6:i386 libxcb-glx0:i386 libxcb1:i386 libxcomposite1:i386 libxcursor1:i386 libxdamage1:i386 libxdmcp6:i386 libxext6:i386 libxfixes3:i386 libxft2:i386 libxi6:i386 libxm4:i386 libxmu6:i386 libxrender1:i386 libxt6:i386 libxtst6:i386
+```
+* Install 64 bits packages:
+```
+libasound2 libasyncns0 libbsd0 libc6 libdbus-1-3 libegl1-mesa libexpat1 libffi6 libflac8 libfontconfig1 libfreetype6 libgcrypt20 libglvnd0-nvidia libglib2.0-0 libgl1-mesa-glx libglx0-glvnd-nvidia libgpg-error0 libice6 libjpeg62-turbo liblz4-1 liblzma5 libnspr4 libnss3 libogg0 libpcre3 libpng16-16 libpulse0 libsm6 libsndfile1 libsqlite3-0 libsystemd0 libuuid1 libvorbisenc2 libvorbis0a libwrap0 libx11-6 libx11-xcb1 libxau6 libxcb-glx0 libxcb1 libxcomposite1 libxcursor1 libxdamage1 libxdmcp6 libxext6 libxfixes3 libxi6 libxml2 libxrender1 libxslt1.1 libxtst6 zlib1g
+```
+* Install fonts packages:
+```
+libasound2 libasyncns0 libbsd0 libc6 libdbus-1-3 libegl1-mesa libexpat1 libffi6 libflac8 libfontconfig1 libfreetype6 libgcrypt20 libglvnd0-nvidia libgl
 ```
 ## Run
 * Export some environment variables:
