@@ -9,6 +9,8 @@
 * Run with sudo or as root: `./LiberoSoC_vXX.YLinux.bin`
 * Follow the instructions of the installer.
 
+> Note: if no space is available in your home, you can export IATEMPDIR with a new location (`export IATEMPDIR=/<MY_NEW_TMP>`).
+
 ## FlashPro5 support
 * Create */etc/udev/rules.d/70-microsemi.rules* with the following content:
 ```
