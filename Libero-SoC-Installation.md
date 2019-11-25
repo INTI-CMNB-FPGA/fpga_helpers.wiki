@@ -69,3 +69,26 @@ export PATH=/opt/Microsemi/Libero_v11.8/Libero/bin:${PATH}
 ```
 /opt/Microsemi/Linux_Licensing_Daemon/lmgrd -c /opt/Microsemi/Linux_Licensing_Daemon/License.dat -log /tmp/lmgrd.log
 ```
+* Run Libero (GUI):
+```
+libero
+```
+
+## Erros solutions
+
+* At least in Debian 9, I ran in the following problem when tried to run libero:
+```
+This application failed to start because it could not find or load the Qt platform plugin "xcb"
+in "/mnt/fpga/opt/microsemi/Libero_SoC_v12.2/Libero/lib/plugins".
+
+Available platform plugins are: xcb.
+
+Reinstalling the application may fix this problem.
+Aborted
+```
+It can be solved with a symlink to the system libz:
+```
+$ cd /opt/Microsemi/Libero_SoC_vXX.9/Libero/lib
+$ mv libz.so.1 libz.so.1.bkp
+$ ln -s /lib/x86_64-linux-gnu/libz.so.1
+```
